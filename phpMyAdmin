@@ -1,0 +1,9 @@
+CREATE DATABASE links;
+
+USE links;
+
+CREATE TABLE urls (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    original_url TEXT,
+    short_code VARCHAR(10)
+);
